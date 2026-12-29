@@ -19,6 +19,19 @@ Using a literature-based research and process-design approach, the project propo
 - Evaluate environmental, operational and product-safety considerations.
 - Explore opportunities for agricultural waste reduction and resource recovery within the Nigerian cocoa sector.
 
+Project Deliverables
+1. Technical Research Report (.docx)
+Presents the literature-based conceptual design for valorising cocoa pod husk waste, focusing on the sequential recovery of phenolic-rich extracts and pectin, with conditional biochar production from suitable residual biomass.
+
+2. Process Flow Diagram (.png)
+Provides a visual overview of the proposed cocoa pod husk valorisation process.
+
+3. Editable Process Flow Diagram (.drawio)
+The editable source version of the process flow diagram. It allows users to zoom, navigate, inspect and modify the individual components using diagrams.net.
+
+4. Farmer Collection and Screening Guide
+Provides practical guidance for farmers and collection personnel on identifying, selecting and supplying suitable cocoa pod husk materials for processing.
+
 ## Proposed Valorisation Approach
 
 The proposed process involves:
